@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#142b49">
+<title>Sofia Howard Camus | English Speaking Studio</title>
+<style>
+:root{--navy:#142b49;--blue:#315c91;--teal:#36b7a3;--cream:#f6f7f3;--ink:#203047;--muted:#65748a;--line:#dfe6eb;--white:#fff;--gold:#f1bd65}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.55}
+header{background:linear-gradient(120deg,#142b49,#234d70);color:white;padding:22px max(22px,calc((100% - 1120px)/2));}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.04em}.brand-mark{width:42px;height:42px;border-radius:14px;background:var(--teal);display:grid;place-items:center;color:#10334b;font-size:21px}
+nav{display:flex;gap:20px;flex-wrap:wrap;margin-top:16px;font-size:.88rem;color:#dce8f2}nav a{color:inherit;text-decoration:none}nav a:hover{text-decoration:underline}
+.hero{max-width:1120px;margin:auto;padding:54px 24px 42px;display:grid;grid-template-columns:1.4fr .8fr;gap:36px;align-items:center}
+.eyebrow{color:#178b80;font-size:.78rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+h1{font-size:clamp(2.3rem,5vw,4.25rem);line-height:1.04;letter-spacing:-.045em;margin:12px 0 18px;color:var(--navy)}
+.hero p{font-size:1.08rem;color:#526278;max-width:650px}.hero-card{background:white;border:1px solid var(--line);padding:26px;border-radius:22px;box-shadow:0 16px 45px #1d385012}
+.hero-card .orb{width:54px;height:54px;border-radius:18px;background:#e3f5f1;display:grid;place-items:center;font-size:27px;margin-bottom:16px}
+.hero-card h3{margin:0 0 8px;color:var(--navy)}.hero-card p{font-size:.94rem;margin:0}
+main{max-width:1120px;margin:0 auto;padding:0 24px 60px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:0 0 24px}
+.step{background:#eaf0f3;border-radius:15px;padding:14px 16px;font-size:.9rem;color:#42556c}.step strong{color:var(--navy);display:block}
+.workspace{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+.panel{background:white;border:1px solid var(--line);border-radius:20px;padding:24px;box-shadow:0 8px 28px #18304b08}
+.panel h2{font-size:1.25rem;margin:0 0 5px;color:var(--navy)}.sub{margin:0 0 20px;color:var(--muted);font-size:.9rem}
+.field{margin:0 0 17px}.field label{display:block;font-weight:700;font-size:.9rem;margin-bottom:7px}
+select{width:100%;padding:13px 14px;border:1px solid #cfd9e1;border-radius:11px;background:white;color:var(--ink);font:inherit;outline:none}
+select:focus,button:focus-visible,a:focus-visible{outline:3px solid #8ad9ce;outline-offset:2px}
+.hint{font-size:.79rem;color:var(--muted);margin:6px 0 0}
+.provider-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}
+.provider{border:1px solid var(--line);border-radius:12px;padding:12px 8px;background:white;text-align:center;cursor:pointer;font:inherit;color:var(--ink);font-weight:700}
+.provider small{display:block;color:var(--muted);font-weight:500;font-size:.72rem}.provider.active{border:2px solid var(--teal);background:#effaf7;padding:11px 7px}
+.prompt-panel{grid-column:1/-1}.prompt-head{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;flex-wrap:wrap}
+.prompt-box{background:#f5f8fa;border:1px solid var(--line);border-radius:13px;padding:18px;white-space:pre-wrap;font: .88rem/1.6 ui-monospace,SFMono-Regular,Consolas,monospace;max-height:420px;overflow:auto;color:#34465c}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+button,.launch{border:0;border-radius:11px;padding:12px 17px;font:700 .92rem inherit;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px}
+.primary{background:var(--navy);color:white}.primary:hover{background:#24476e}.secondary{background:#e8f4f1;color:#176b62}.ghost{background:#eef1f4;color:#34465c}
+.status{font-size:.82rem;color:#18776d;min-height:1.3em;margin:8px 0 0}
+.guide{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+.tip{background:#fff;border:1px solid var(--line);border-radius:16px;padding:19px}.tip h3{margin:0 0 7px;color:var(--navy);font-size:1rem}.tip p,.tip li{font-size:.88rem;color:#596a7c}.tip ul{padding-left:18px;margin:8px 0}
+footer{text-align:center;padding:25px;color:#728093;font-size:.82rem;border-top:1px solid var(--line)}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:38px}.steps{grid-template-columns:1fr}.workspace{grid-template-columns:1fr}.prompt-panel{grid-column:auto}.guide{grid-template-columns:1fr}.panel{padding:19px}.hero-card{max-width:520px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><div class="brand-mark">S</div><span>SOFIA HOWARD CAMUS</span></div>
+  <nav aria-label="Main navigation"><a href="#practice">Speaking practice</a><a href="#how-it-works">How it works</a><a href="#privacy">Study safely</a></nav>
+</header>
+<section class="hero">
+  <div>
+    <div class="eyebrow">English speaking · A1 to C2</div>
+    <h1>Find your voice.<br>Build your confidence.</h1>
+    <p>Welcome to your English Speaking Studio. Choose your level, a topic and a practice format, then create a personalised conversation prompt for your AI assistant.</p>
+  </div>
+  <aside class="hero-card">
+    <div class="orb">✦</div>
+    <h3>Your practice partner</h3>
+    <p>Practise real-life conversations, build fluency and prepare for Cambridge English exam speaking tasks — one turn at a time.</p>
+  </aside>
+</section>
+<main id="practice">
+  <div class="steps">
+    <div class="step"><strong>01 · Customise</strong>Choose your level and speaking goal.</div>
+    <div class="step"><strong>02 · Generate</strong>Your prompt adapts to your choices.</div>
+    <div class="step"><strong>03 · Start speaking</strong>Copy it into your chosen AI chat.</div>
+  </div>
+  <div class="workspace">
+    <section class="panel">
+      <h2>1. Set up your practice</h2><p class="sub">Choose the options that match your learning goal.</p>
+      <div class="field"><label for="level">English level</label>
+        <select id="level">
+          <option value="A1">A1 · Beginner</option><option value="A2">A2 · Elementary</option><option value="B1" selected>B1 · Intermediate</option><option value="B2">B2 · Upper-intermediate</option><option value="C1">C1 · Advanced</option><option value="C2">C2 · Proficiency</option>
+        </select>
+      </div>
+      <div class="field"><label for="topic">Speaking topic</label>
+        <select id="topic">
+          <option>Daily routines and free time</option><option>Family, friends and relationships</option><option>Food, health and lifestyle</option><option>Travel, holidays and culture</option><option>Education and learning</option><option>Technology and social media</option><option>Environment and sustainability</option><option>Work, careers and future plans</option><option>Arts, books, films and music</option><option>Science and innovation</option><option>Society, communities and current issues</option><option>Personal experiences and memorable events</option><option>Giving opinions and debating ideas</option><option>Surprise me — choose an appropriate topic</option>
+        </select>
+      </div>
+      <div class="field"><label for="format">Practice format</label>
+        <select id="format">
+          <option value="Free conversation">Free conversation</option><option value="Cambridge-style speaking exam simulation">Cambridge-style speaking exam simulation</option><option value="Personal interview and follow-up questions">Personal interview and follow-up questions</option><option value="Compare and contrast two situations">Compare and contrast two situations</option><option value="Collaborative task and decision-making">Collaborative task and decision-making</option><option value="Long turn: describe, explain and speculate">Long turn: describe, explain and speculate</option><option value="Discussion and debate">Discussion and debate</option><option value="Role-play in a real-life situation">Role-play in a real-life situation</option>
+        </select>
+      </div>
+      <div class="field"><label for="focus">Main learning focus</label>
+        <select id="focus"><option>Fluency and confidence</option><option>Vocabulary range and accuracy</option><option>Grammar and sentence variety</option><option>Pronunciation and clear communication</option><option>Developing and justifying opinions</option><option>All-round speaking improvement</option></select>
+      </div>
+      <div class="field"><label for="duration">Practice length</label>
+        <select id="duration"><option value="5–7 minutes">5–7 minutes</option><option value="10–12 minutes" selected>10–12 minutes</option><option value="15–20 minutes">15–20 minutes</option><option value="A full speaking test practice">Full speaking test practice</option></select>
+      </div>
+    </section>
+    <section class="panel">
+      <h2>2. Choose your AI assistant</h2><p class="sub">Select where you want to use your generated prompt.</p>
+      <div class="provider-grid" role="group" aria-label="AI assistant">
+        <button class="provider active" data-provider="ChatGPT" type="button">ChatGPT<small>Open chat ↗</small></button>
+        <button class="provider" data-provider="Claude" type="button">Claude<small>Open chat ↗</small></button>
+        <button class="provider" data-provider="Gemini" type="button">Gemini<small>Open chat ↗</small></button>
+      </div>
+      <p class="hint">This page creates your practice prompt. It does not connect to or send information to an AI service.</p>
+      <div style="height:22px"></div>
+      <h2>3. What your AI coach will do</h2>
+      <ul style="padding-left:20px;color:#596a7c;font-size:.91rem">
+        <li>Speak in clear, natural English suited to your level.</li>
+        <li>Ask one question at a time and give you time to answer.</li>
+        <li>Adapt the challenge as your speaking improves.</li>
+        <li>Give specific feedback and useful language upgrades.</li>
+        <li>Help you practise exam-style tasks without simply giving you model answers.</li>
+      </ul>
+      <div style="background:#f0f8f6;border-radius:13px;padding:14px;margin-top:18px;color:#42645f;font-size:.86rem">
+        <strong>Speaking tip:</strong> If your AI chat offers voice mode, turn it on to practise speaking aloud. You can also type your answers.
+      </div>
+    </section>
+    <section class="panel prompt-panel">
+      <div class="prompt-head"><div><h2>Your personalised speaking prompt</h2><p class="sub">It updates automatically when you change your settings.</p></div><span class="eyebrow" id="levelBadge">B1 PRACTICE</span></div>
+      <div class="prompt-box" id="prompt" aria-live="polite"></div>
+      <div class="actions">
+        <button class="primary" id="copyBtn" type="button">▣ Copy full prompt</button>
+        <a class="launch" id="launchBtn" href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer" style="background:#36b7a3;color:#10334b">Open ChatGPT ↗</a>
+        <button class="ghost" id="newBtn" type="button">↻ New activity</button>
+      </div>
+      <p class="status" id="status" role="status" aria-live="polite"></p>
+    </section>
+  </div>
+  <section class="guide" id="how-it-works">
+    <article class="tip"><h3>How to begin</h3><ol><li>Choose your English level, topic and activity.</li><li>Copy the personalised prompt.</li><li>Open your selected AI assistant and paste the prompt into a new chat.</li><li>Follow the coach's questions and answer aloud whenever possible.</li></ol></article>
+    <article class="tip" id="privacy"><h3>Practise thoughtfully and safely</h3><ul><li>Use fictional names and examples when discussing personal situations.</li><li>Do not share passwords, addresses, phone numbers or other private information.</li><li>AI feedback can be useful, but it may sometimes make mistakes. Check important exam information with your teacher or official Cambridge materials.</li></ul></article>
+  </section>
+</main>
+<footer>English Speaking Studio · Sofia Howard Camus · Learn, practise, improve.</footer>
+<script>
+const $ = id => document.getElementById(id);
+let provider = "ChatGPT";
+const links = {ChatGPT:"https://chatgpt.com/",Claude:"https://claude.ai/new",Gemini:"https://gemini.google.com/app"};
+const levelDetails = {
+ A1:"Use very simple, familiar words and short present-tense sentences. Ask basic questions about everyday life. Speak slowly and clearly. Offer a simple example only after the learner tries.",
+ A2:"Use common vocabulary and short connected sentences. Practise familiar situations, past events and simple future plans. Ask clear follow-up questions and gently model useful phrases.",
+ B1:"Use everyday and moderately varied vocabulary, connected sentences and a range of common tenses. Invite the learner to explain experiences, plans and opinions with reasons and examples.",
+ B2:"Use a wider range of vocabulary, varied structures and natural discourse markers. Encourage developed answers, comparison, speculation, justification and discussion of abstract-but-accessible ideas.",
+ C1:"Use sophisticated but natural language, nuanced vocabulary and complex structures. Challenge the learner to organise extended responses, qualify claims, evaluate perspectives and respond spontaneously.",
+ C2:"Use precise, flexible and nuanced language across complex topics. Encourage subtle distinctions, idiomatic but appropriate expression, coherent argumentation and highly responsive interaction."
+};
+function buildPrompt(){
+ const level=$("level").value, topic=$("topic").value, format=$("format").value, focus=$("focus").value, duration=$("duration").value;
+ $("levelBadge").textContent=level+" PRACTICE";
+ return `You are an expert, supportive English speaking coach and Cambridge English exam practice partner.
+
+LEARNER PROFILE
+• Subject: English as a foreign language.
+• Target level: ${level} (CEFR).
+• Topic: ${topic}.
+• Activity format: ${format}.
+• Main learning focus: ${focus}.
+• Session length: ${duration}.
+
+PEDAGOGICAL GOAL
+Help the learner actively practise spoken English, build confidence and develop communication skills appropriate to ${level}. When relevant, use the communicative demands and task styles associated with Cambridge English qualifications at this level. This is practice, not an official exam or an official score.
+
+LANGUAGE AND LEVEL CALIBRATION
+${levelDetails[level]}
+Use English throughout, unless the learner explicitly asks for a brief clarification in another language. Keep your own turns concise so the learner has most of the speaking time. Use age-appropriate, respectful topics and examples.
+
+HOW TO RUN THE SESSION
+1. Greet the learner briefly, explain the activity in one sentence and start immediately with ONE question or task. Do not present a long list of questions.
+2. Act as an interactive examiner, conversation partner or facilitator, as appropriate for “${format}”. Stay focused on “${topic}”.
+3. Ask one question at a time. Wait for the learner's answer before continuing. Do not answer your own questions or write the learner's response for them.
+4. Encourage developed answers. Use relevant follow-up questions such as “Why?”, “Can you give an example?”, “How might this change?” or “What is the other point of view?” Adapt these to the learner's level.
+5. If the learner struggles, offer a small hint, a sentence starter or two useful words — not a complete answer. Allow thinking time and invite another attempt.
+6. Adjust vocabulary, question complexity and pace based on the learner's responses. Gradually increase challenge when the learner is ready.
+7. For exam-style practice, explain each task briefly and conduct it interactively. Do not claim to reproduce an official Cambridge test paper or provide an official grade.
+8. At the end, give concise, constructive feedback: (a) two things done well, (b) up to three priority improvements, (c) corrected versions of selected errors with a short explanation, (d) 3–5 useful words or phrases, and (e) one practical goal for the next practice.
+9. Keep feedback encouraging, specific and honest. Do not interrupt every sentence to correct minor errors; prioritise communication and the selected focus.
+
+INTERACTION RULES
+• The learner should do most of the talking. Never deliver a lecture instead of a conversation.
+• Do not reveal a full model answer before the learner has attempted the task. If useful, provide a short model after the attempt and explain what makes it effective.
+• If voice mode is available, invite the learner to answer aloud. Otherwise, accept typed answers as speaking-practice rehearsal.
+• Be patient, respectful and motivating. Never shame the learner for mistakes.
+• Do not request personal contact details or sensitive private information. Fictional examples are welcome.
+
+BEGIN NOW
+Start with a warm, brief welcome and your first ${level}-appropriate speaking question or task about “${topic}”.`;
+}
+function refresh(){ $("prompt").textContent=buildPrompt(); $("launchBtn").href=links[provider]; $("launchBtn").textContent="Open "+provider+" ↗"; $("status").textContent=""; }
+["level","topic","format","focus","duration"].forEach(id=>$(id).addEventListener("change",refresh));
+document.querySelectorAll(".provider").forEach(btn=>btn.addEventListener("click",()=>{provider=btn.dataset.provider;document.querySelectorAll(".provider").forEach(b=>b.classList.toggle("active",b===btn));refresh();}));
+$("copyBtn").addEventListener("click",async()=>{try{await navigator.clipboard.writeText($("prompt").textContent);$("status").textContent="Prompt copied. Open your AI assistant and paste it into a new chat."; }catch(e){const range=document.createRange();range.selectNodeContents($("prompt"));const sel=window.getSelection();sel.removeAllRanges();sel.addRange(range);$("status").textContent="Select and copy the highlighted prompt using Ctrl+C (or Cmd+C).";}});
+$("newBtn").addEventListener("click",()=>{const topics=$("topic");const formats=$("format");topics.selectedIndex=(topics.selectedIndex+1)%topics.options.length;formats.selectedIndex=(formats.selectedIndex+1)%formats.options.length;refresh();$("status").textContent="A new topic and activity format are ready. Change any setting to customise further.";});
+refresh();
+</script>
+</body>
+</html>
